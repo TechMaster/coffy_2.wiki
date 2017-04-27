@@ -5,10 +5,10 @@ npm install
 Chạy app sử dụng Nunjucks👍 
 
 ```
-node app.js
+node nunjucks/app.js
 ```
 
 Chạy app sử dụng Vuejs 
 ```
-node app_vue.js
+node vuejs/app_vue.js
 ```
